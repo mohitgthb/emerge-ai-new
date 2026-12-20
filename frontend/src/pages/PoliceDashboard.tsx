@@ -86,7 +86,7 @@ export default function PoliceDashboard() {
     })),
     ...policeUnits.map((p) => ({
       id: p.id, lat: p.latitude, lng: p.longitude,
-      label: p.vehicleNo, color: '#a855f7', icon: '??',
+      label: p.vehicleNo, color: '#a855f7', icon: '🚓',
     })),
   ];
 
@@ -154,7 +154,7 @@ export default function PoliceDashboard() {
                   </div>
                 </div>
                 <p className="text-sm text-foreground/80 truncate">
-                  {s.status} � SOS #{s.sosCount}
+                  {s.status} · SOS #{s.sosCount}
                 </p>
                 <div className="flex items-center gap-2 mt-2 text-[11px] text-muted-foreground">
                   <MapPin className="w-3 h-3" />{s.latitude.toFixed(4)}, {s.longitude.toFixed(4)}

@@ -32,11 +32,11 @@ export default function HospitalDashboard() {
   const mapMarkers: MapMarker[] = [
     ...hospitals.map((h) => ({
       id: h.id, lat: h.latitude, lng: h.longitude,
-      label: h.name, color: '#22c55e', icon: '??',
+      label: h.name, color: '#22c55e', icon: '🏥',
     })),
     ...ambulances.filter((a) => a.status === 'EN_ROUTE').map((a) => ({
       id: a.id, lat: a.latitude, lng: a.longitude,
-      label: a.vehicleNo, color: '#3b82f6', icon: '??',
+      label: a.vehicleNo, color: '#3b82f6', icon: '🚑',
     })),
   ];
 
@@ -47,7 +47,7 @@ export default function HospitalDashboard() {
           <HospitalIcon className="w-5 h-5 text-primary" /> Hospital Dashboard
         </h2>
         <p className="text-xs text-muted-foreground font-mono mt-1">
-          {activeDispatches.length} INCOMING � {totalBeds} BEDS TOTAL
+          {activeDispatches.length} INCOMING · {totalBeds} BEDS TOTAL
         </p>
       </div>
 
